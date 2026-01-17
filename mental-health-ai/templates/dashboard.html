@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Your Mood History</h2>
+
+<ul>
+  {% for m in moods %}
+    <li>{{ m.timestamp.strftime('%d %b %H:%M') }} — {{ m.mood }}</li>
+  {% endfor %}
+</ul>
+
+{% endblock %}

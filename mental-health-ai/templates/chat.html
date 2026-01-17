@@ -1,0 +1,35 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="chat-wrapper">
+
+    <div class="chat-header">
+        💬 Mental Health Assistant
+    </div>
+
+    <div id="chat-messages" class="chat-container">
+        <!-- Messages will appear here -->
+    </div>
+
+    <div class="chat-input-area">
+        <input
+            id="chat-input"
+            type="text"
+            placeholder="Type how you feel..."
+            autocomplete="off"
+        />
+
+        <button id="send-btn" title="Send">
+            ➤
+        </button>
+
+        <button id="voice-btn" title="Speak">
+            🎤
+        </button>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+{% endblock %}

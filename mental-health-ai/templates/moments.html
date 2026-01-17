@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<h2>Positive Moments 🌟</h2>
+
+<form method="POST">
+    <input name="moment" placeholder="Share something happy..." required>
+    <button type="submit">Save</button>
+</form>
+
+<h3>Your Saved Moments</h3>
+{% for moment in moments %}
+<div class="entry">
+    <p>{{ moment.moment }}</p>
+    <small>{{ moment.timestamp }}</small>
+</div>
+{% endfor %}
+
+{% endblock %}
